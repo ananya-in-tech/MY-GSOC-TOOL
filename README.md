@@ -312,11 +312,11 @@ The following users have forked this project:
 - [karunarapolu/MY-GSOC-TOOL](https://github.com/karunarapolu/MY-GSOC-TOOL) - ⭐ 0 stars
 - [abdallahrali/MY-GSOC-TOOL](https://github.com/abdallahrali/MY-GSOC-TOOL) - ⭐ 0 stars
 - [Sumit6307/MY-GSOC-TOOL](https://github.com/Sumit6307/MY-GSOC-TOOL) - ⭐ 0 stars
-- [budeglobalenterprise/MY-GSOC-TOOL](https://github.com/budeglobalenterprise/MY-GSOC-TOOL) - ⭐ 0 stars
+- [budeglobal/MY-GSOC-TOOL](https://github.com/budeglobal/MY-GSOC-TOOL) - ⭐ 0 stars
 - [DishaA06/MY-GSOC-TOOL](https://github.com/DishaA06/MY-GSOC-TOOL) - ⭐ 0 stars
 - [Krishiv-Mahajan/MY-GSOC-TOOL](https://github.com/Krishiv-Mahajan/MY-GSOC-TOOL) - ⭐ 0 stars
 
-_Last updated: 2027-01-01 05:29:36 UTC_
+_Last updated: 2027-01-02 04:56:03 UTC_
 <!-- FORKS_END -->
 
 ---
